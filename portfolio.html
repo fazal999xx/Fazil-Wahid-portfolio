@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Fazil Wahid | Developer Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Inter;
+  background:#0a0f1c;
+  color:white;
+  line-height:1.6;
+}
+
+/* TOP HERO */
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:radial-gradient(circle at top,#1e3a8a,#0a0f1c);
+  padding:40px;
+}
+
+.hero h1{
+  font-size:48px;
+  font-weight:800;
+}
+
+.hero span{
+  color:#38bdf8;
+}
+
+.hero p{
+  margin-top:15px;
+  opacity:0.85;
+  font-size:18px;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:12px 25px;
+  background:#38bdf8;
+  color:#0a0f1c;
+  font-weight:700;
+  border-radius:30px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+}
+
+/* SECTIONS */
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+.section{
+  margin-bottom:40px;
+}
+
+.card{
+  background:#111827;
+  padding:25px;
+  border-radius:15px;
+  border:1px solid #1f2a44;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:#38bdf8;
+}
+
+h2{
+  color:#38bdf8;
+  margin-bottom:10px;
+}
+
+/* SKILLS */
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.skills span{
+  background:#1f2937;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:13px;
+}
+
+/* PROJECTS */
+.project{
+  margin-top:10px;
+  padding:10px 0;
+  border-left:3px solid #38bdf8;
+  padding-left:10px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  font-size:13px;
+  opacity:0.6;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>Fazil Wahid <span>Totakhail</span></h1>
+    <p>Computer Science Student | Web Developer | Python & React Learner</p>
+    <a href="#about" class="btn">Explore My Work</a>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ABOUT -->
+  <div class="section" id="about">
+    <div class="card">
+      <h2>About Me</h2>
+      <p>
+        I am a Computer Science student at Kardan University focused on web development,
+        programming, and cybersecurity. I enjoy building real projects to improve my skills
+        and prepare for entry-level software roles.
+      </p>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="card">
+      <h2>Education</h2>
+      <p><b>Kardan University</b> — BS Computer Science (5th Semester)</p>
+      <p><b>Ahmad Shah Baba School</b></p>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="card">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React (basic)</span>
+        <span>Python</span>
+        <span>Java</span>
+        <span>Data Structures</span>
+        <span>Cybersecurity</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <div class="section">
+    <div class="card">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <b>Portfolio Website</b>
+        <p>Personal developer portfolio built using HTML & CSS.</p>
+      </div>
+
+      <div class="project">
+        <b>Programming Practice</b>
+        <p>Small exercises in Python, JavaScript, and data structures.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="section">
+    <div class="card">
+      <h2>Contact</h2>
+      <p>Email: fazalwahid7921@gmail.com</p>
+      <p>Phone: 0774122315</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Fazil Wahid — Built with HTML & CSS
+</footer>
+
+</body>
+</html>
